@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a bug or verification/install issue in sparrow_verify.sh
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with the macOS installer script.
+        For issues with Sparrow Wallet itself (not this installer), please report them upstream at [sparrowwallet/sparrow](https://github.com/sparrowwallet/sparrow/issues).
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS version and architecture
+      description: Output of `sw_vers -productVersion` and `uname -m`
+      placeholder: "e.g., macOS 15.3 (arm64)"
+    validations:
+      required: true
+
+  - type: input
+    id: gpg_version
+    attributes:
+      label: GnuPG version
+      description: Output of `gpg --version | head -n 1`
+      placeholder: "e.g., gpg (GnuPG) 2.4.7"
+    validations:
+      required: false
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Terminal output
+      description: Run `./sparrow_verify.sh --debug` and paste the output below (redact any personal paths if desired).
+      render: shell
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Sparrow Wallet upstream issues
+    url: https://github.com/sparrowwallet/sparrow/issues
+    about: Report bugs or feature requests for Sparrow Wallet itself (this repo only maintains the macOS verification & installer script).

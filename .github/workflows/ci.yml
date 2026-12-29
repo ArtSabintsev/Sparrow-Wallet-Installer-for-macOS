@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  shellcheck:
+    name: ShellCheck
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify ShellCheck is installed
+        run: |
+          if ! command -v shellcheck >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y shellcheck
+          fi
+          shellcheck --version
+
+      - name: Run ShellCheck
+        run: shellcheck -s bash sparrow_verify.sh tests/run_tests.sh
+
+  test-macos:
+    name: macOS Test Suite
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check macOS Bash version
+        run: /bin/bash --version
+
+      - name: Check script syntax with stock /bin/bash
+        run: |
+          /bin/bash -n sparrow_verify.sh
+          /bin/bash -n tests/run_tests.sh
+
+      - name: Run offline test suite
+        run: /bin/bash tests/run_tests.sh

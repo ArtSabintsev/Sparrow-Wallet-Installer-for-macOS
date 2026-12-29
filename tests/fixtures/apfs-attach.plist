@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>system-entities</key>
+	<array>
+		<dict>
+			<key>content-hint</key>
+			<string>GUID_partition_scheme</string>
+			<key>dev-entry</key>
+			<string>/dev/disk10</string>
+			<key>potentially-mountable</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>41504653-0000-11AA-AA11-00306543ECAC</string>
+			<key>dev-entry</key>
+			<string>/dev/disk11s1</string>
+			<key>mount-point</key>
+			<string>/private/tmp/sparrow-install.XXXXXX/mnt/dmg.AbCdEf</string>
+			<key>potentially-mountable</key>
+			<true/>
+			<key>volume-kind</key>
+			<string>apfs</string>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>Apple_APFS</string>
+			<key>dev-entry</key>
+			<string>/dev/disk10s1</string>
+			<key>potentially-mountable</key>
+			<false/>
+		</dict>
+	</array>
+</dict>
+</plist>

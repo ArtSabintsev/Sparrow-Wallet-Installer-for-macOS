@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>system-entities</key>
+	<array>
+		<dict>
+			<key>content-hint</key>
+			<string>GUID_partition_scheme</string>
+			<key>dev-entry</key>
+			<string>/dev/disk7</string>
+			<key>potentially-mountable</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>Apple_HFS</string>
+			<key>dev-entry</key>
+			<string>/dev/disk7s2</string>
+			<key>mount-point</key>
+			<string>/Volumes/Sparrow Wallet 1</string>
+			<key>potentially-mountable</key>
+			<true/>
+		</dict>
+	</array>
+</dict>
+</plist>
