@@ -16,6 +16,8 @@ SKIP_COUNT=0
 
 TEST_WORK_DIR=$(mktemp -d "${TMPDIR:-/tmp}/sparrow-tests.XXXXXXXXXX")
 
+# Invoked indirectly via EXIT trap.
+# shellcheck disable=SC2329
 cleanup_tests() {
     local exit_code=$?
     set +e
